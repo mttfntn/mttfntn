@@ -7,16 +7,16 @@
 
 <!--BLENDER:START-->
 <p>
-<a href="https://github.com/mttfntn/snapshot-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/solid-snapshot.svg?v=9"><img src="cards/light/solid-snapshot.svg?v=9" alt="solid-snapshot"></picture></a>
-<a href="https://github.com/mttfntn/driver-controller-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/driver-controller.svg?v=9"><img src="cards/light/driver-controller.svg?v=9" alt="driver-controller"></picture></a>
+<a href="https://github.com/mttfntn/resource-safeguard-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/resource-safeguard.svg?v=9"><img src="cards/light/resource-safeguard.svg?v=9" alt="resource-safeguard"></picture></a>
+<a href="https://github.com/mttfntn/shrinkpatch-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/shrinkpatch.svg?v=9"><img src="cards/light/shrinkpatch.svg?v=9" alt="shrinkpatch"></picture></a>
 </p>
 <p>
-<a href="https://github.com/mttfntn/ior-material-list-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/ior-material-list.svg?v=9"><img src="cards/light/ior-material-list.svg?v=9" alt="ior-material-list"></picture></a>
-<a href="https://github.com/mttfntn/tissue-blender-5"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/tissue-blender-5.svg?v=9"><img src="cards/light/tissue-blender-5.svg?v=9" alt="tissue-blender-5"></picture></a>
+<a href="https://github.com/mttfntn/sanzo-wada-colors-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/sanzo-wada-colors.svg?v=9"><img src="cards/light/sanzo-wada-colors.svg?v=9" alt="sanzo-wada-colors"></picture></a>
+<a href="https://github.com/mttfntn/composition-guides-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/composition-guides.svg?v=9"><img src="cards/light/composition-guides.svg?v=9" alt="composition-guides"></picture></a>
 </p>
 <p>
-<a href="https://github.com/mttfntn/unused-data-blocks-detector-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/unused-data-blocks.svg?v=9"><img src="cards/light/unused-data-blocks.svg?v=9" alt="unused-data-blocks"></picture></a>
-<a href="https://github.com/mttfntn/transforms-checker-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/transforms-checker.svg?v=9"><img src="cards/light/transforms-checker.svg?v=9" alt="transforms-checker"></picture></a>
+<a href="https://github.com/mttfntn/lut-manager-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/lut-manager.svg?v=9"><img src="cards/light/lut-manager.svg?v=9" alt="lut-manager"></picture></a>
+<a href="https://github.com/mttfntn/mesh-analyzer-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/mesh-analyzer.svg?v=9"><img src="cards/light/mesh-analyzer.svg?v=9" alt="mesh-analyzer"></picture></a>
 </p>
 <!--BLENDER:END-->
 
@@ -64,8 +64,8 @@
 
 <!--LANGUAGES:START-->
 ```text
-Python      ████████████████░░░░   80.5 %
-Rust        ███░░░░░░░░░░░░░░░░░   12.7 %
+Python      ████████████████░░░░   80.6 %
+Rust        ███░░░░░░░░░░░░░░░░░   12.6 %
 JavaScript  █░░░░░░░░░░░░░░░░░░░    2.6 %
 Swift       ░░░░░░░░░░░░░░░░░░░░    1.7 %
 PowerShell  ░░░░░░░░░░░░░░░░░░░░    0.9 %
